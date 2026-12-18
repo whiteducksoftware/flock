@@ -1,6 +1,6 @@
 # 🗺️ Flock Roadmap to 1.0
 
-Flock 0.5 is the current release line (`flock-core` on PyPI). The planned work below is scheduled for **Q4 2026**: the Flock 1.0 release scope, and integrations that are qualified separately from it. Every item links to its GitHub issue, which holds the scope and the current state.
+Flock 0.5 is the current release line (`flock-core` on PyPI). The planned work below is scheduled for **Q1 2027**: the Flock 1.0 release scope, and integrations that are qualified separately from it. Every item links to its GitHub issue, which holds the scope and the current state.
 
 ---
 
@@ -17,7 +17,7 @@ Flock 0.5 is the current release line (`flock-core` on PyPI). The planned work b
 
 ---
 
-## 🚀 Flock 1.0 (Q4 2026)
+## 🚀 Flock 1.0 (Q1 2027)
 
 ### Safe access and data protection
 - Authenticated API, dashboard and WebSocket access with per-recipient visibility ([#280](https://github.com/whiteducksoftware/flock/issues/280), [#430](https://github.com/whiteducksoftware/flock/issues/430), [#431](https://github.com/whiteducksoftware/flock/issues/431), [#432](https://github.com/whiteducksoftware/flock/issues/432)).
@@ -51,7 +51,7 @@ The 1.0 release is qualified for a single process with the SQLite store. Interru
 
 ---
 
-## 🔌 Alongside 1.0 (Q4 2026, qualified separately)
+## 🔌 Alongside 1.0 (Q1 2027, qualified separately)
 
 These are planned for the same time frame but are not part of the 1.0 release scope; each is qualified on its own.
 
